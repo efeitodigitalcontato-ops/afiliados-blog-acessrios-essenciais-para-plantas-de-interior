@@ -1,0 +1,31 @@
+{
+  "theme": "acessórios essenciais para plantas de interior",
+  "categories": [
+    {
+      "value": "acess-rios-essenciais-para-plantas-de-interior",
+      "label": "Acessórios essenciais para plantas de interior"
+    },
+    {
+      "value": "dicas",
+      "label": "Dicas de Acessórios essenciais para plantas de interior"
+    },
+    {
+      "value": "analises",
+      "label": "Análises e Guias"
+    }
+  ],
+  "images": [
+    {
+      "value": "/recommended-acess-rios-essenciais-para-plantas-de-interior-1.jpg",
+      "label": "Acessórios essenciais para plantas de interior Premium"
+    },
+    {
+      "value": "/recommended-acess-rios-essenciais-para-plantas-de-interior-2.jpg",
+      "label": "Acessórios essenciais para plantas de interior Custo-Benefício"
+    },
+    {
+      "value": "/recommended-acess-rios-essenciais-para-plantas-de-interior-3.jpg",
+      "label": "Melhores Acessórios essenciais para plantas de interior"
+    }
+  ]
+}
